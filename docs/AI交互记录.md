@@ -99,8 +99,122 @@
 - （待补充：我核对测评集后修改的用例与理由，例如把某条从 answer 改为 refuse 的判据。）
 - 我的决策：第二轮全过之后不再调参数收工，避免对测评集过拟合；阈值保持 0.35/0.64 不动，理由见阶段 6。
 
+## 附录 A：AI 输出材料摘录（可直接引用进报告）
+
+> 以下均为本项目会话中真实产生、已验证的输出，摘自代码与运行结果。
+
+### A1. 闸门返回契约（Bug 1 修复后的代码约定，app/gates.py）
+
+```python
+def run_all_gates(question, results, coverage, conf_threshold=None) -> dict:
+    """依次过四道闸门。返回 {passed, blocked_by, reason}。"""
+    ok, reason = compliance_gate(question)
+    if not ok:
+        return {"passed": False, "blocked_by": "compliance", "reason": reason}
+    ok, reason = timeliness_gate(question, coverage)
+    if not ok:
+        return {"passed": False, "blocked_by": "timeliness", "reason": reason}
+    ok, reason = traceability_gate(results)
+    if not ok:
+        return {"passed": False, "blocked_by": "traceability", "reason": reason}
+    ok, reason = confidence_gate(results, threshold=conf_threshold)
+    if not ok:
+        return {"passed": False, "blocked_by": "confidence", "reason": reason}
+    return {"passed": True, "blocked_by": None, "reason": ""}
+```
+
+### A2. 意图分层判定（Bug 2 修复核心，app/intent.py）
+
+```python
+DOMINANT: dict[str, list[str]] = {
+    "out_of_scope": ["股价", "内幕", "买入", "卖出", "天气", "会不会涨"],
+    "comparison": ["对比", "相比", "比较", "谁更", "哪家", "两者", "同业", "同行"],
+    "definition": ["什么是", "定义", "会计政策", "会计估计", "口径", "指什么", ...],
+    "list_inventory": ["清单", "名单", "列举", "有哪些", "董事长", "利润分配", "子公司"],
+    "trend": ["趋势", "历年", "近3年", "近三年", "逐年", "增速", "走势", "复合增长"],
+    "ratio_metric": ["毛利率", "净利率", "净资产收益率", "ROE", "资产负债率", ...],
+    "composition": ["构成", "占比", "分产品", "分行业", "分地区", "分渠道", "比重"],
+}
+# 对比类问题常同时带指标词（"毛利率谁更高"），对比意图优先
+_DOMINANT_PRIORITY = ["out_of_scope", "comparison", "definition", "list_inventory",
+                      "trend", "ratio_metric", "composition"]
+```
+
+### A3. 知识边界分层阈值（阶段 6 方案，app/pipeline.py + config.py）
+
+```python
+# config.py
+CONFIDENCE_THRESHOLD = 0.35           # 常规：能识别出公司
+COMPANY_UNKNOWN_THRESHOLD = 0.64      # 盲搜：识别不出知识库公司时更严
+
+# pipeline.py
+conf_threshold = (
+    config.CONFIDENCE_THRESHOLD if company else config.COMPANY_UNKNOWN_THRESHOLD
+)
+gate = gates.run_all_gates(question, results, cov, conf_threshold=conf_threshold)
+```
+
+实测分数依据：合法无公司问题 top ≥ 0.656（放行）；拼多多 0.616（拦截）；天气 0.452（拦截）。
+
+### A4. 测评汇总输出（第二轮，eval/results.json）
+
+```json
+{
+  "total": 46,
+  "passed": 46,
+  "pass_rate": 1.0,
+  "intent_accuracy": 1.0,
+  "refuse_accuracy": 1.0,
+  "keyword_accuracy": null,
+  "degraded_cases": 40,
+  "elapsed_sec": 7.3
+}
+```
+
+### A5. SSE 流式响应实例（服务端实测，中兴通讯 2024 营收）
+
+```
+event: meta
+data: {"session_id": "579920c4dd0e", "intent": "amount_lookup", "intent_label": "金额查询",
+       "intent_method": "rule", "company": "中兴通讯", "response_type": "结论",
+       "sources": [{"chunk_id": "中兴通讯2024年年度报告#p119#c0", "page": 119, "score": 0.7884, ...}],
+       "gate": {"passed": true, "blocked_by": null, "reason": ""}}
+
+event: delta
+data: {"text": "【降级模式：...原文摘录...}
+
+event: done
+data: {"degraded": true, "blocked": false, "n_sources": 8, "top_score": 0.7884}
+```
+
+拒答路径实例（一心堂 2020）：meta 中 `blocked_by: "timeliness"`，delta 为
+「【时效闸门】知识库仅覆盖 2024–2025 年年度报告……无法回答 2020 年的数据」。
+
+### A6. 换档对比实测数据（scripts/gear_compare.py 运行输出）
+
+| 档位 | 意图 | 拒答 | 观察 |
+|---|---|---|---|
+| 基准（top_k 8 / 阈值 0.35+0.64 / 闸门开） | 100% | 100% | 无失败 |
+| top_k 4 / 12 | 100% | 100% | 意图/拒答与块数无关，差异在回答质量 |
+| 阈值 0.25 | 100% | 95.7% | 漏拦 H03 天气、I01 拼多多 |
+| 阈值 0.45 | 100% | 95.7% | 同上两条险过/漏过 |
+| 闸门全关 | 100% | 87.0% | 6 条应拒答全部硬答 |
+
+## 附录 B：提示词材料（本会话中我对 AI 的真实指令，转述）
+
+> 以下为开发过程中我发给 AI 的指令要点（转述而非逐字），供报告「使用的提示词」部分引用。
+
+1. 「仓库是空的，选择从零搭建（方案 B），不要找模板。」
+2. 「维度组合卡采用你推荐的方案；模型接口用 OpenAI 兼容格式，key 我自己填 .env。」
+3. 「实现八类意图识别、四道闸门、SSE 流式、多轮指代消解；没有模型 key 时要能降级运行。」
+4. 「测评集按 8 类意图各出 ≥5 条、总数 ≥40，必须包含应拒答用例和知识库外用例。」
+5. 「Chroma 持久化在这个环境跑不通，加自动回退内存模式的兜底，不要删功能。」
+6. 「冒烟测试发现普通问题全被合规闸门拦了，查一下闸门函数的返回语义。」
+7. 「测评意图准确率只有 73.9%，分析失败模式再改，不要盲目调权重。」
+
 ## 待补充（我自己要写的内容）
 
 - [ ] 我对提示词模板（templates.py 系统提示词）做过的具体修改及理由
 - [ ] 测评结果出来后，我对阈值/召回参数做过的调整记录
 - [ ] 演示视频脚本定稿过程中与 AI 的往返
+- [ ] 阶段 7 中我核对测评集后修改的用例与判据
