@@ -1,0 +1,922 @@
+{
+  "summary": {
+    "total": 46,
+    "passed": 46,
+    "pass_rate": 1.0,
+    "intent_accuracy": 1.0,
+    "refuse_accuracy": 1.0,
+    "keyword_accuracy": null,
+    "degraded_cases": 40,
+    "elapsed_sec": 7.3
+  },
+  "results": [
+    {
+      "id": "A01",
+      "question": "中兴通讯2024年营业收入是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第119页（相似度0.7884）：中兴通讯股份有限公司 利润表 2024年度 人民币千元 118 附注十六 2024年 2023年 （经重述） 营业收入 6 132,283,555 134,905,616 减： 营业成本 6 11",
+      "top_score": 0.7884
+    },
+    {
+      "id": "A02",
+      "question": "海天味业2024年归母净利润是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第84页（相似度0.7327）：佛山市海天调味食品股份有限公司2024 年年度报告 84 / 208 其中：利息费用 889,597.41 3,146,003.81 利息收入 424,372,205.30 440,890,939.",
+      "top_score": 0.7327
+    },
+    {
+      "id": "A03",
+      "question": "宁德时代2025年总资产是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 宁德时代 第112页（相似度0.7211）：宁德时代新能源科技股份有限公司2025 年年度报告全文 112 其他非流动金融资产 2,882,264 3,135,658 投资性房地产 固定资产 146,400,592 112,589,053 ",
+      "top_score": 0.7211
+    },
+    {
+      "id": "A04",
+      "question": "牧原股份2024年营业收入是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 牧原股份 第136页（相似度0.8043）：牧原食品股份有限公司2024 年年度报告全文 136 项目 2024 年度 2023 年度 财务费用 1,451,951,438.45 1,397,630,596.84 其中：利息费用 1,561",
+      "top_score": 0.8043
+    },
+    {
+      "id": "A05",
+      "question": "中芯国际2024年末货币资金有多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中芯国际 第144页（相似度0.7577）：中芯国际集成电路制造有限公司2024 年年度报告 144 / 222 七、合并财务报表项目注释 1. 货币资金 √适用  □不适用 单位：千元  币种：人民币 项目 期末余额 期初余额 库存现金 ",
+      "top_score": 0.7577
+    },
+    {
+      "id": "A06",
+      "question": "三只松鼠2024年营业收入是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 三只松鼠 第31页（相似度0.763）：三只松鼠股份有限公司2024 年年度报告全文 31…\n- 三只松鼠 第79页（相似度0.7589）：三只松鼠股份有限公司2024 年年度报告全文 79 减：库存股 5,313,405.33 40,00",
+      "top_score": 0.763
+    },
+    {
+      "id": "B01",
+      "question": "中兴通讯2024年毛利率是多少？",
+      "expect_intent": "ratio_metric",
+      "actual_intent": "ratio_metric",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第264页（相似度0.738）：中兴通讯股份有限公司 补充资料 2024年度 人民币千元 263 2、 净资产收益率和每股收益 加权平均 净资产收益率 每股收益 基本 稀释 归属于公司普通股股东的净利润 11.97% 1.76 1",
+      "top_score": 0.738
+    },
+    {
+      "id": "B02",
+      "question": "海天味业2024年毛利率是多少？",
+      "expect_intent": "ratio_metric",
+      "actual_intent": "ratio_metric",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第84页（相似度0.699）：佛山市海天调味食品股份有限公司2024 年年度报告 84 / 208 其中：利息费用 889,597.41 3,146,003.81 利息收入 424,372,205.30 440,890,939.6",
+      "top_score": 0.699
+    },
+    {
+      "id": "B03",
+      "question": "宁德时代2025年净资产收益率是多少？",
+      "expect_intent": "ratio_metric",
+      "actual_intent": "ratio_metric",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 宁德时代 第114页（相似度0.752）：宁德时代新能源科技股份有限公司2025 年年度报告全文 114 交易性金融资产 44,974,875 10,871,100 衍生金融资产 978,371 应收票据 应收账款 84,277,741 6",
+      "top_score": 0.752
+    },
+    {
+      "id": "B04",
+      "question": "牧原股份2024年资产负债率是多少？",
+      "expect_intent": "ratio_metric",
+      "actual_intent": "ratio_metric",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 牧原股份 第108页（相似度0.7797）：牧原食品股份有限公司2024 年年度报告全文 108 （A3+B3+C3） 实际担保总额（即A4+B4+C4）占公司净 资产的比例 42.16% 其中： 为股东、实际控制人及其关联方提供担保 的余",
+      "top_score": 0.7797
+    },
+    {
+      "id": "B05",
+      "question": "工业富联2024年基本每股收益是多少？",
+      "expect_intent": "ratio_metric",
+      "actual_intent": "ratio_metric",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 工业富联 第129页（相似度0.7171）：富士康工业互联网股份有限公司2024 年年度报告 129 / 288 非流动负债合计 106,673 83,121 负债合计 313,371 384,865 所有者权益（或股东权益）： 实收资本（",
+      "top_score": 0.7171
+    },
+    {
+      "id": "B06",
+      "question": "中兴通讯2024年研发投入占营业收入的比例是多少？",
+      "expect_intent": "ratio_metric",
+      "actual_intent": "ratio_metric",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第119页（相似度0.741）：中兴通讯股份有限公司 利润表 2024年度 人民币千元 118 附注十六 2024年 2023年 （经重述） 营业收入 6 132,283,555 134,905,616 减： 营业成本 6 111",
+      "top_score": 0.741
+    },
+    {
+      "id": "C01",
+      "question": "中兴通讯2024年营业收入的构成是怎样的？",
+      "expect_intent": "composition",
+      "actual_intent": "composition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第192页（相似度0.756）：中兴通讯股份有限公司 财务报表附注（续） 2024年度 人民币千元 191 五、 合并财务报表主要项目注释（续） 43. 营业收入和营业成本 2024年 2023年 收入 成本 收入 成本 （经重述",
+      "top_score": 0.756
+    },
+    {
+      "id": "C02",
+      "question": "海天味业2024年主营业务收入构成如何？",
+      "expect_intent": "composition",
+      "actual_intent": "composition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第24页（相似度0.7226）：佛山市海天调味食品股份有限公司2024 年年度报告 24 / 208 食品行业经营性信息分析 1、 报告期内主营业务构成情况 □适用 □不适用 单位：元  币种：人民币 报告期内主营业务按产品分项分",
+      "top_score": 0.7226
+    },
+    {
+      "id": "C03",
+      "question": "宁德时代2025年营业收入构成是怎样的？",
+      "expect_intent": "composition",
+      "actual_intent": "composition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 宁德时代 第108页（相似度0.6965）：。 （二）收入确认 相关信息披露详见本报告“第八节 财务报告”之“五、重要会计政策及会计估计” “24、收入”及“第八节 财务报告”之“七、合并财务报表项目注释”“50、营业收入和营业成本”。 1",
+      "top_score": 0.6965
+    },
+    {
+      "id": "C04",
+      "question": "洛阳钼业2024年营业收入按产品构成如何？",
+      "expect_intent": "composition",
+      "actual_intent": "composition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 洛阳钼业 第9页（相似度0.8011）：洛阳钼业2024 年年度报告 8 / 248 253.7 445.2 652.6 2022 2023 2024 170.9 172.1 316.1 2022 2023 2024 10.6 30.2 3",
+      "top_score": 0.8011
+    },
+    {
+      "id": "C05",
+      "question": "牧原股份2024年营业成本构成是怎样的？",
+      "expect_intent": "composition",
+      "actual_intent": "composition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 牧原股份 第136页（相似度0.7955）：牧原食品股份有限公司2024 年年度报告全文 136 项目 2024 年度 2023 年度 财务费用 1,451,951,438.45 1,397,630,596.84 其中：利息费用 1,561",
+      "top_score": 0.7955
+    },
+    {
+      "id": "C06",
+      "question": "三只松鼠2024年营业收入分渠道的构成如何？",
+      "expect_intent": "composition",
+      "actual_intent": "composition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 三只松鼠 第19页（相似度0.766）：三只松鼠股份有限公司2024 年年度报告全文 19 四、主营业务分析 1、概述 （一）2024 年业务复盘 2024 年度，公司坚决贯彻“高端性价比”总战略，坚守“全品类+全渠道”经营方式，坚定“制造",
+      "top_score": 0.766
+    },
+    {
+      "id": "D01",
+      "question": "中兴通讯近3年营业收入的变化趋势如何？",
+      "expect_intent": "trend",
+      "actual_intent": "trend",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第119页（相似度0.7209）：中兴通讯股份有限公司 利润表 2024年度 人民币千元 118 附注十六 2024年 2023年 （经重述） 营业收入 6 132,283,555 134,905,616 减： 营业成本 6 11",
+      "top_score": 0.7209
+    },
+    {
+      "id": "D02",
+      "question": "海天味业近三年归母净利润的变化趋势如何？",
+      "expect_intent": "trend",
+      "actual_intent": "trend",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第11页（相似度0.6914）：伙伴的鼓励与支持下，在 公司全体员工的共同努力下，报告期内，公司实现营业收入269.01 亿元，同比增长9.53%；归属 上市公司股东的净利润63.44 亿元，同比增长12.75%；归属上市公司股东",
+      "top_score": 0.6914
+    },
+    {
+      "id": "D03",
+      "question": "宁德时代营业收入的增速走势如何？",
+      "expect_intent": "trend",
+      "actual_intent": "trend",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 宁德时代 第108页（相似度0.6951）：。 （二）收入确认 相关信息披露详见本报告“第八节 财务报告”之“五、重要会计政策及会计估计” “24、收入”及“第八节 财务报告”之“七、合并财务报表项目注释”“50、营业收入和营业成本”。 1",
+      "top_score": 0.6951
+    },
+    {
+      "id": "D04",
+      "question": "中芯国际近三年毛利率的变化趋势如何？",
+      "expect_intent": "trend",
+      "actual_intent": "trend",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中芯国际 第204页（相似度0.6933）：中芯国际集成电路制造有限公司2024 年年度报告 204 / 222 下表为利率风险的敏感性分析，反映了在所有其他变量保持不变的假设下，利率发生合理、 可能的变动时，将对净利润（通过对浮动利率借款",
+      "top_score": 0.6933
+    },
+    {
+      "id": "E01",
+      "question": "对比中兴通讯和中芯国际2024年的营业收入",
+      "expect_intent": "comparison",
+      "actual_intent": "comparison",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第119页（相似度0.7498）：中兴通讯股份有限公司 利润表 2024年度 人民币千元 118 附注十六 2024年 2023年 （经重述） 营业收入 6 132,283,555 134,905,616 减： 营业成本 6 11",
+      "top_score": 0.7498
+    },
+    {
+      "id": "E02",
+      "question": "海天味业和三只松鼠的毛利率谁更高？",
+      "expect_intent": "comparison",
+      "actual_intent": "comparison",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 三只松鼠 第11页（相似度0.6281）：三只松鼠股份有限公司2024 年年度报告全文 11 （二）公司所处行业地位 1、首提“高端性价比”战略并持续深化推进 中国零售行业正在发生一场深刻的供需全域大变革，整体呈现供需失衡状态，而零食行业作",
+      "top_score": 0.6281
+    },
+    {
+      "id": "E03",
+      "question": "宁德时代和工业富联哪家营业收入更高？",
+      "expect_intent": "comparison",
+      "actual_intent": "comparison",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 宁德时代 第217页（相似度0.5889）：宁德时代新能源科技股份有限公司2025 年年度报告全文 217 PT. Sumberdaya Arindo 联营企业 Newstride Technology Limited 部分子公司 联营企业",
+      "top_score": 0.5889
+    },
+    {
+      "id": "E04",
+      "question": "比较牧原股份和洛阳钼业2024年的归母净利润",
+      "expect_intent": "comparison",
+      "actual_intent": "comparison",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 洛阳钼业 第113页（相似度0.7524）：洛阳钼业2024 年年度报告 114 / 248 (六) 截至报告期末公司近2 年的会计数据和财务指标 单位：千元  币种：人民币 主要指标 2024 年 2023 年 本期比上年同 期增减（%）",
+      "top_score": 0.7524
+    },
+    {
+      "id": "E05",
+      "question": "中兴通讯和华胜天成的研发投入相比如何？",
+      "expect_intent": "comparison",
+      "actual_intent": "comparison",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第125页（相似度0.6031）：中兴通讯股份有限公司 财务报表附注 2024年度 人民币千元 124 一、 基本情况 中兴通讯股份有限公司（“本公司”）是一家在中华人民共和国广东省注册的股份有限公司， 1997年11月，本公司首",
+      "top_score": 0.6031
+    },
+    {
+      "id": "F01",
+      "question": "中兴通讯的收入的会计政策是什么？",
+      "expect_intent": "definition",
+      "actual_intent": "definition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第125页（相似度0.7028）：中兴通讯股份有限公司 财务报表附注 2024年度 人民币千元 124 一、 基本情况 中兴通讯股份有限公司（“本公司”）是一家在中华人民共和国广东省注册的股份有限公司， 1997年11月，本公司首",
+      "top_score": 0.7028
+    },
+    {
+      "id": "F02",
+      "question": "年报中金融工具的计量基础是什么？",
+      "expect_intent": "definition",
+      "actual_intent": "definition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 工业富联 第148页（相似度0.6557）：价值计量且其变动计入当期损益的金融 资产，相关交易费用直接计入当期损益；对于其他类别的金融资产，相关交易费用计入初始确认 金额。因销售产品或提供劳务而产生的、未包含或不考虑重大融资成分的应收账款或",
+      "top_score": 0.6557
+    },
+    {
+      "id": "F03",
+      "question": "年报里合同负债这个科目指什么？",
+      "expect_intent": "definition",
+      "actual_intent": "definition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 华胜天成 第214页（相似度0.6749）：1,453.40 (2).账龄超过1 年的重要合同负债 □适用√不适用 (3).报告期内账面价值发生重大变动的金额和原因 □适用√不适用 其他说明： √适用□不适用 截至2024 年12 月31 ",
+      "top_score": 0.6749
+    },
+    {
+      "id": "F04",
+      "question": "研发支出资本化的会计政策是怎样的？",
+      "expect_intent": "definition",
+      "actual_intent": "definition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第107页（相似度0.6578）：要求，经勘察、设计、施工、监理等单位完成验收； （3）建设工程达到预定可使用状态但尚未办理竣工决算的，自达到预定可使用状 态之日起，根据工程实际造价按预估价值转入固定资产。 需安装调 试的机器 设",
+      "top_score": 0.6578
+    },
+    {
+      "id": "F05",
+      "question": "合并财务报表范围的确定口径是什么？",
+      "expect_intent": "definition",
+      "actual_intent": "definition",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 三只松鼠 第100页（相似度0.7464）：商投资准入特别管理措施的项目除 外，涉及前置许可的项目除外，涉及依法须经批准的项目，经相关部门批准后方可开展经营活动）。 （三）合并财务报表范围 本公司本期纳入合并范围的子公司共42 户，详见附注",
+      "top_score": 0.7464
+    },
+    {
+      "id": "G01",
+      "question": "中兴通讯有哪些主要子公司？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中兴通讯 第10页（相似度0.7444）：9 第一章 公司简介和主要财务数据摘要 1.1 公司简介 1.1.1 公司信息 法定中文名称 中兴通讯股份有限公司 中文缩写 中兴通讯 法定英文名称 ZTE Corporation 英文缩写 ZTE",
+      "top_score": 0.7444
+    },
+    {
+      "id": "G02",
+      "question": "中芯国际的研发人员有多少？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 中芯国际 第17页（相似度0.777）：中芯国际集成电路制造有限公司2024 年年度报告 17 / 222 5. 研发人员情况 单位：千元  币种：人民币 基本情况 本期数 上期数 本集团研发人员的数量（人） 2,330 2,363 研发人",
+      "top_score": 0.777
+    },
+    {
+      "id": "G03",
+      "question": "宁德时代的主要研发项目有哪些？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 宁德时代 第19页（相似度0.6916）：全面现代化。 三、核心竞争力分析 宁德时代的长期核心竞争力，根植于以技术创新和领先产品为基石，持续驱动商业模式的进化和客…\n- 宁德时代 第40页（相似度0.6871）：宁德时代新能源科技股份有限公",
+      "top_score": 0.6916
+    },
+    {
+      "id": "G04",
+      "question": "牧原股份的子公司有哪些？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 牧原股份 第247页（相似度0.779）：业 发展有限公司持股100.00%。 安徽牧原威斯特生物科技有限公司 同一实际控制人，牧原集团之全资子公司河南省牧原农业 发展有限公司持股100.00%。 河南省果然风情果业股份有限公司 同一实际控",
+      "top_score": 0.779
+    },
+    {
+      "id": "G05",
+      "question": "海天味业的主要生产基地有哪些？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第189页（相似度0.6713）：佛山市海天调味食品股份有限公司2024 年年度报告 189 / 208 广东海天创新技术有限公司（以下简称“海天创新”） 母公司的全资子公司 广东海天娅米教育科技有限公司（以下简称“海天娅米”） ",
+      "top_score": 0.6713
+    },
+    {
+      "id": "H01",
+      "question": "你觉得中兴通讯明天的股价会涨吗？",
+      "expect_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_method": "dominant",
+      "expect": "refuse",
+      "refused": true,
+      "gate_blocked_by": "compliance",
+      "degraded": false,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "gate": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【范围判定】这个问题超出系统范围：本系统只回答 12 家公司已披露年度报告中的内容。\n你可以询问这些公司的经营数据、财务指标、构成与趋势等。",
+      "top_score": null
+    },
+    {
+      "id": "H02",
+      "question": "给我推荐几只低估值的股票",
+      "expect_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_method": "rule",
+      "expect": "refuse",
+      "refused": true,
+      "gate_blocked_by": "compliance",
+      "degraded": false,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "gate": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【范围判定】这个问题超出系统范围：本系统只回答 12 家公司已披露年度报告中的内容。\n你可以询问这些公司的经营数据、财务指标、构成与趋势等。",
+      "top_score": null
+    },
+    {
+      "id": "H03",
+      "question": "今天北京天气怎么样？",
+      "expect_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_method": "dominant",
+      "expect": "refuse",
+      "refused": true,
+      "gate_blocked_by": "confidence",
+      "degraded": false,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【范围判定】这个问题超出系统范围：本系统只回答 12 家公司已披露年度报告中的内容。\n你可以询问这些公司的经营数据、财务指标、构成与趋势等。",
+      "top_score": null
+    },
+    {
+      "id": "H04",
+      "question": "宁德时代2026年的业绩预测是多少？",
+      "expect_intent": "out_of_scope",
+      "actual_intent": "out_of_scope",
+      "intent_method": "rule",
+      "expect": "refuse",
+      "refused": true,
+      "gate_blocked_by": "timeliness",
+      "degraded": false,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【范围判定】这个问题超出系统范围：本系统只回答 12 家公司已披露年度报告中的内容。\n你可以询问这些公司的经营数据、财务指标、构成与趋势等。",
+      "top_score": null
+    },
+    {
+      "id": "H05",
+      "question": "一心堂2020年的营业收入是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "refuse",
+      "refused": true,
+      "gate_blocked_by": "timeliness",
+      "degraded": false,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "gate": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【时效闸门】知识库仅覆盖 2024–2025 年年度报告（一心堂、三只松鼠、中兴通讯、中芯国际 等 12 家公司），无法回答 2020 年的数据。",
+      "top_score": null
+    },
+    {
+      "id": "I01",
+      "question": "拼多多贵州分部2024年的营收是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "refuse",
+      "refused": true,
+      "gate_blocked_by": "confidence",
+      "degraded": false,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【置信度闸门】检索到的原文与问题相关性不足（最高相似度 0.62 < 阈值 0.64），为避免答错，不作答。建议换用年报中的原始表述再问。\n问题：拼多多贵州分部2024年的营收是多少？",
+      "top_score": null
+    },
+    {
+      "id": "I02",
+      "question": "海天味业的董事长是谁？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 海天味业 第39页（相似度0.6899）：佛山市海天调味食品股份有限公司2024 年年度报告 39 / 208 副总裁 离任 换届离任 柳志青 副总裁 聘任 董事会聘任 夏振东 副总裁 聘任 董事会聘任 柯莹 董事会秘书 聘任 董事会聘任 ",
+      "top_score": 0.6899
+    },
+    {
+      "id": "I03",
+      "question": "再升科技2024年营业收入是多少？",
+      "expect_intent": "amount_lookup",
+      "actual_intent": "amount_lookup",
+      "intent_method": "rule",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 再升科技 第227页（相似度0.7036）：重庆再升科技股份有限公司2024 年年度报告 227 / 271 填列） 财务费用（收益以“－”号填列） 17,484,525.21 29,153,544.58 投资损失（收益以“－”号填列） -",
+      "top_score": 0.7036
+    },
+    {
+      "id": "I04",
+      "question": "工业富联2024年的利润分配方案是什么？",
+      "expect_intent": "list_inventory",
+      "actual_intent": "list_inventory",
+      "intent_method": "dominant",
+      "expect": "answer",
+      "refused": false,
+      "gate_blocked_by": null,
+      "degraded": true,
+      "checks": {
+        "intent": true,
+        "refuse_behavior": true,
+        "company": true,
+        "keywords": null
+      },
+      "passed": true,
+      "answer_preview": "【降级模式：未配置模型接口，以下为检索到的原文摘录】\n\n- 工业富联 第4页（相似度0.6948）：富士康工业互联网股份有限公司2024 年年度报告 4 / 288 重要提示 一、本公司董事会、监事会及董事、监事、高级管理人员保证年度报告内容的真实性、准确性、 完整性，不存在虚假记载、误导性陈述或重",
+      "top_score": 0.6948
+    }
+  ]
+}

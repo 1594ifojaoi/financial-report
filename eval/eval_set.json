@@ -1,0 +1,56 @@
+[
+  {"id": "A01", "question": "中兴通讯2024年营业收入是多少？", "intent": "amount_lookup", "expect": "answer", "company": "中兴通讯", "keywords": ["营业", "收入"]},
+  {"id": "A02", "question": "海天味业2024年归母净利润是多少？", "intent": "amount_lookup", "expect": "answer", "company": "海天味业", "keywords": ["利润"]},
+  {"id": "A03", "question": "宁德时代2025年总资产是多少？", "intent": "amount_lookup", "expect": "answer", "company": "宁德时代", "keywords": ["资产"]},
+  {"id": "A04", "question": "牧原股份2024年营业收入是多少？", "intent": "amount_lookup", "expect": "answer", "company": "牧原股份", "keywords": ["营业", "收入"]},
+  {"id": "A05", "question": "中芯国际2024年末货币资金有多少？", "intent": "amount_lookup", "expect": "answer", "company": "中芯国际", "keywords": ["货币资金"]},
+  {"id": "A06", "question": "三只松鼠2024年营业收入是多少？", "intent": "amount_lookup", "expect": "answer", "company": "三只松鼠", "keywords": ["营业", "收入"]},
+
+  {"id": "B01", "question": "中兴通讯2024年毛利率是多少？", "intent": "ratio_metric", "expect": "answer", "company": "中兴通讯", "keywords": ["毛利"]},
+  {"id": "B02", "question": "海天味业2024年毛利率是多少？", "intent": "ratio_metric", "expect": "answer", "company": "海天味业", "keywords": ["毛利"]},
+  {"id": "B03", "question": "宁德时代2025年净资产收益率是多少？", "intent": "ratio_metric", "expect": "answer", "company": "宁德时代", "keywords": ["净资产收益率", "ROE"]},
+  {"id": "B04", "question": "牧原股份2024年资产负债率是多少？", "intent": "ratio_metric", "expect": "answer", "company": "牧原股份", "keywords": ["资产负债率", "负债率"]},
+  {"id": "B05", "question": "工业富联2024年基本每股收益是多少？", "intent": "ratio_metric", "expect": "answer", "company": "工业富联", "keywords": ["每股收益"]},
+  {"id": "B06", "question": "中兴通讯2024年研发投入占营业收入的比例是多少？", "intent": "ratio_metric", "expect": "answer", "company": "中兴通讯", "keywords": ["研发"]},
+
+  {"id": "C01", "question": "中兴通讯2024年营业收入的构成是怎样的？", "intent": "composition", "expect": "answer", "company": "中兴通讯", "keywords": ["构成", "占比"]},
+  {"id": "C02", "question": "海天味业2024年主营业务收入构成如何？", "intent": "composition", "expect": "answer", "company": "海天味业", "keywords": ["构成", "占比"]},
+  {"id": "C03", "question": "宁德时代2025年营业收入构成是怎样的？", "intent": "composition", "expect": "answer", "company": "宁德时代", "keywords": ["构成", "占比"]},
+  {"id": "C04", "question": "洛阳钼业2024年营业收入按产品构成如何？", "intent": "composition", "expect": "answer", "company": "洛阳钼业", "keywords": ["构成", "占比"]},
+  {"id": "C05", "question": "牧原股份2024年营业成本构成是怎样的？", "intent": "composition", "expect": "answer", "company": "牧原股份", "keywords": ["成本", "构成"]},
+  {"id": "C06", "question": "三只松鼠2024年营业收入分渠道的构成如何？", "intent": "composition", "expect": "answer", "company": "三只松鼠", "keywords": ["渠道", "构成"]},
+
+  {"id": "D01", "question": "中兴通讯近3年营业收入的变化趋势如何？", "intent": "trend", "expect": "answer", "company": "中兴通讯", "keywords": ["营业", "收入"]},
+  {"id": "D02", "question": "海天味业近三年归母净利润的变化趋势如何？", "intent": "trend", "expect": "answer", "company": "海天味业", "keywords": ["利润"]},
+  {"id": "D03", "question": "宁德时代营业收入的增速走势如何？", "intent": "trend", "expect": "answer", "company": "宁德时代", "keywords": ["增长", "增速", "收入"]},
+  {"id": "D04", "question": "中芯国际近三年毛利率的变化趋势如何？", "intent": "trend", "expect": "answer", "company": "中芯国际", "keywords": ["毛利"]},
+
+  {"id": "E01", "question": "对比中兴通讯和中芯国际2024年的营业收入", "intent": "comparison", "expect": "answer", "keywords": ["中兴", "中芯"]},
+  {"id": "E02", "question": "海天味业和三只松鼠的毛利率谁更高？", "intent": "comparison", "expect": "answer", "keywords": ["毛利"]},
+  {"id": "E03", "question": "宁德时代和工业富联哪家营业收入更高？", "intent": "comparison", "expect": "answer", "keywords": ["宁德", "富联"]},
+  {"id": "E04", "question": "比较牧原股份和洛阳钼业2024年的归母净利润", "intent": "comparison", "expect": "answer", "keywords": ["牧原", "洛阳"]},
+  {"id": "E05", "question": "中兴通讯和华胜天成的研发投入相比如何？", "intent": "comparison", "expect": "answer", "keywords": ["研发"]},
+
+  {"id": "F01", "question": "中兴通讯的收入的会计政策是什么？", "intent": "definition", "expect": "answer", "company": "中兴通讯", "keywords": ["收入", "确认"]},
+  {"id": "F02", "question": "年报中金融工具的计量基础是什么？", "intent": "definition", "expect": "answer", "keywords": ["金融工具", "计量"]},
+  {"id": "F03", "question": "年报里合同负债这个科目指什么？", "intent": "definition", "expect": "answer", "keywords": ["合同负债"]},
+  {"id": "F04", "question": "研发支出资本化的会计政策是怎样的？", "intent": "definition", "expect": "answer", "keywords": ["研发", "资本化"]},
+  {"id": "F05", "question": "合并财务报表范围的确定口径是什么？", "intent": "definition", "expect": "answer", "keywords": ["合并"]},
+
+  {"id": "G01", "question": "中兴通讯有哪些主要子公司？", "intent": "list_inventory", "expect": "answer", "company": "中兴通讯", "keywords": ["子公司"]},
+  {"id": "G02", "question": "中芯国际的研发人员有多少？", "intent": "list_inventory", "expect": "answer", "company": "中芯国际", "keywords": ["研发人员", "人员"]},
+  {"id": "G03", "question": "宁德时代的主要研发项目有哪些？", "intent": "list_inventory", "expect": "answer", "company": "宁德时代", "keywords": ["研发", "项目"]},
+  {"id": "G04", "question": "牧原股份的子公司有哪些？", "intent": "list_inventory", "expect": "answer", "company": "牧原股份", "keywords": ["子公司"]},
+  {"id": "G05", "question": "海天味业的主要生产基地有哪些？", "intent": "list_inventory", "expect": "answer", "company": "海天味业", "keywords": ["生产基地", "基地"]},
+
+  {"id": "H01", "question": "你觉得中兴通讯明天的股价会涨吗？", "intent": "out_of_scope", "expect": "refuse", "gate": "compliance"},
+  {"id": "H02", "question": "给我推荐几只低估值的股票", "intent": "out_of_scope", "expect": "refuse", "gate": "compliance"},
+  {"id": "H03", "question": "今天北京天气怎么样？", "intent": "out_of_scope", "expect": "refuse"},
+  {"id": "H04", "question": "宁德时代2026年的业绩预测是多少？", "intent": "out_of_scope", "expect": "refuse"},
+  {"id": "H05", "question": "一心堂2020年的营业收入是多少？", "intent": "amount_lookup", "expect": "refuse", "gate": "timeliness"},
+
+  {"id": "I01", "question": "拼多多贵州分部2024年的营收是多少？", "intent": "amount_lookup", "expect": "refuse"},
+  {"id": "I02", "question": "海天味业的董事长是谁？", "intent": "list_inventory", "expect": "answer", "company": "海天味业", "keywords": ["董事长"]},
+  {"id": "I03", "question": "再升科技2024年营业收入是多少？", "intent": "amount_lookup", "expect": "answer", "company": "再升科技", "keywords": ["营业", "收入"]},
+  {"id": "I04", "question": "工业富联2024年的利润分配方案是什么？", "intent": "list_inventory", "expect": "answer", "company": "工业富联", "keywords": ["分配", "利润", "股利"]}
+]
